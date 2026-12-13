@@ -1,0 +1,6 @@
+{
+  "threshold": 0.10514029935002327,
+  "image_size": 256,
+  "score": "top_1_percent_mse",
+  "heatmap_max": 0.10514029935002327
+}

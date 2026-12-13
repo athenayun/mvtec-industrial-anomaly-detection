@@ -1,0 +1,10 @@
+-r requirements.txt
+pandas
+scikit-learn
+matplotlib
+seaborn
+opencv-python-headless
+torchvision
+jupyterlab
+ipykernel
+tqdm

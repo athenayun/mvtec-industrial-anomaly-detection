@@ -27,3 +27,6 @@ runs/
 
 # Environment variables
 .env
+
+# Allow the baseline model for application deployment
+!artifacts/models/bottle_ae.pt
